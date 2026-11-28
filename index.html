@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ShopEase Online Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1 id="heading">Welcome to ShopEase Online Store</h1>
+
+    <button id="themeBtn">Change Theme</button>
+    <button id="menuBtn">Show Menu</button>
+
+    <ul id="menu" hidden>
+        <li>Home</li>
+        <li>Products</li>
+        <li>Contact</li>
+    </ul>
+
+    <hr>
+
+    <h2>Our Products</h2>
+
+    <div class="product">
+        <h3>Mobile Phone</h3>
+        <img src="mobile.png" alt="Mobile">
+        <p>Price: ₹15,000</p>
+        <button onclick="addToCart('Mobile Phone', 15000)">
+            Add to Cart
+        </button>
+    </div>
+
+    <div class="product">
+        <h3>Laptop</h3>
+        <img src="laptop.jpg" alt="Laptop">
+        <p>Price: ₹50,000</p>
+        <button onclick="addToCart('Laptop', 50000)">
+            Add to Cart
+        </button>
+    </div>
+
+    <div class="product">
+        <h3>Headphones</h3>
+        <img src="headphones.jpg" alt="Headphones">
+        <p>Price: ₹2,000</p>
+        <button onclick="addToCart('Headphones', 2000)">
+            Add to Cart
+        </button>
+    </div>
+
+    <hr>
+
+    <h2>Shopping Cart</h2>
+
+    <ul id="cartList"></ul>
+
+    <h3 id="total">Total: ₹0</h3>
+
+    <button id="removeBtn">Remove Last Item</button>
+
+    <hr>
+
+    <h2>Customer Feedback</h2>
+
+    <form id="feedbackForm">
+
+        <input type="text" id="customerName"
+               placeholder="Enter Your Name" required>
+
+        <br><br>
+
+        <input type="email" id="email"
+               placeholder="Enter Email" required>
+
+        <br><br>
+
+        <select id="rating" required>
+            <option value="">Select Rating</option>
+            <option value="Excellent">Excellent</option>
+            <option value="Good">Good</option>
+            <option value="Average">Average</option>
+        </select>
+
+        <br><br>
+
+        <button type="submit">Submit Feedback</button>
+
+    </form>
+
+    <p id="message"></p>
+
+    <hr>
+
+    <h2>Dynamic Product</h2>
+
+    <button id="addProductBtn">Add New Product</button>
+    <button id="replaceBtn">Replace Heading</button>
+    <button id="removeProductBtn">Remove New Product</button>
+
+    <div id="newProduct"></div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
